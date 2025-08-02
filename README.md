@@ -1,4 +1,4 @@
-![WhatsApp Image 2025-08-02 at 05 54 54_1b67cf83](https://github.com/user-attachments/assets/404ca3b7-5af0-480f-b79e-3720b96a52b2)# Game_In_Java
+# Game_In_Java
 # 🕹️ Escape the Spider - Java 2D Game
 
 A simple 2D Java game where the player moves forward while dodging falling spiders. If a spider hits the player, the game ends with a "Game Over" message. Reach the right end of the screen to win the game. A "Restart" button allows the player to replay the game.
@@ -32,8 +32,13 @@ Timers and Animation
 Collision Detection (Rectangle intersection)
 
 Object-Oriented Programming
+start
+![WhatsApp Image 2025-08-02 at 05 54 54_1b67cf83](https://github.com/user-attachments/assets/404ca3b7-5af0-480f-b79e-3720b96a52b2)
+Win
+<img width="1076" height="777" alt="image" src="https://github.com/user-attachments/assets/9b09bbf2-7412-4e21-b35d-9963f8a51038" />
+gameover
+<img width="1029" height="778" alt="image" src="https://github.com/user-attachments/assets/f9e22be0-ea4d-4002-b48f-d893962bd497" />
 
-| Start Game                 | Game Over                        | You Win                |
-| -------------------------- | -------------------------------- | ---------------------- |
-| ![start](start.jpg)        |   ![gameover](gameover.png)      | ![win](win.png) |
+
+
 
